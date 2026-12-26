@@ -1,6 +1,6 @@
 LTspice 26.2.1 for Windows
-Circuit: C:\Users\HP\Documents\a. my code space\z_ de skilla\project3_filter\RC_lowpass.net
-Start Time: Sat Dec 26 02:08:24 2026
+Circuit: C:\Users\HP\Documents\a. my code space\z_ de skilla\project3_filter\RC_lowpass\RC_lowpass.net
+Start Time: Sat Dec 26 16:55:43 2026
 solver = Normal
 Maximum thread count: 4
 tnom = 27
@@ -10,6 +10,10 @@ method = trap
 .OP point found by inspection.
 
 Files loaded:
-C:\Users\HP\Documents\a. my code space\z_ de skilla\project3_filter\RC_lowpass.net
+C:\Users\HP\Documents\a. my code space\z_ de skilla\project3_filter\RC_lowpass\RC_lowpass.net
 
-Total elapsed time: 0.342 seconds.
+C:\Users\HP\Documents\a. my code space\z_ de skilla\project3_filter\RC_lowpass\RC_lowpass.net(7): Voltage not found.
+.meas AC fc WHEN mag(V(out))=1/sqrt(2)
+                     ^^^^^^
+
+Total elapsed time: 0.193 seconds.
